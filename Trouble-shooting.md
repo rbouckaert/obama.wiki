@@ -1,5 +1,5 @@
 
-# No ESS at all!
+# No ESS in Tracer at all!
 
 When a parameter gets stuck at a value, the ESS cannot be calculate and Tracer reports and ESS of "-". This typically happens with indicator variables such as useExternalFreqs, hasInvariableSites and hasGammaRates, and is completely harmless.
 
